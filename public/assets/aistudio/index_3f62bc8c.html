@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07080d" />
+  <meta name="description" content="Download the Android APK for Desi Horror: Haveli 1998 — a first-person Indian survival-escape horror game set in a monsoon-drenched haveli." />
+  <title>Desi Horror: Haveli 1998 — Official APK Download</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%2307080d'/><path d='M32 12c6 10 10 16 10 22a10 10 0 1 1-20 0c0-6 4-12 10-22z' fill='%23ff9e38'/><path d='M12 42c6 10 34 10 40 0l-6-4H18z' fill='%23c8943a'/></svg>" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Atmospheric full-screen overlays -->
+  <canvas id="rain-canvas" aria-hidden="true"></canvas>
+  <div id="lightning-flash" aria-hidden="true"></div>
+  <div id="grain-overlay" aria-hidden="true"></div>
+  <div id="scanlines" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav-bar">
+    <a href="#top" class="brand">
+      <span class="diya-dot"></span>
+      <span>HAVELI <b>1998</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#story">Lore</a>
+      <a href="#features">Features</a>
+      <a href="#items">Escape</a>
+      <a href="#install">Install APK</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="btn-ambience" class="btn-ghost" title="Toggle Monsoon Rain &amp; Ghungroo Ambience">🔇 Sound</button>
+      <a href="#download" class="btn-nav-cta">Get APK</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img id="hero-img" src="./assets/hero-haveli.jpg" alt="Abandoned 1998 Indian Haveli courtyard during midnight monsoon rain" />
+        <div class="hero-vignette"></div>
+      </div>
+
+      <!-- Camcorder corner HUD -->
+      <div class="vhs-corner tl"><span class="rec-dot"></span> REC &nbsp; 17 AUG 1998</div>
+      <div class="vhs-corner tr" id="vhs-clock">23:47:12</div>
+
+      <div class="hero-content">
+        <p class="eyebrow">INDIAN SURVIVAL-ESCAPE HORROR • ANDROID &amp; WEB</p>
+        <h1 class="glitch" data-text="HAVELI 1998">HAVELI <span>1998</span></h1>
+        <p class="hindi-tagline">पायल की आवाज़ सुनो... पर पीछे मत मुड़ना।</p>
+        <p class="hero-sub">
+          Trapped inside a rain-soaked haveli with a dying torch, five matchsticks, and something wearing <em>ghungroo</em> in the dark. Find three items. Unseal the North Gate. Get out alive.
+        </p>
+
+        <div class="cta-group" id="download">
+          <button id="btn-download-apk" class="btn-primary">
+            <span class="dl-icon">⬇</span>
+            <span class="dl-text">
+              <strong>DOWNLOAD ANDROID APK</strong>
+              <small>v0.1.0 Vertical Slice • Android 8.0+ • Offline Ready</small>
+            </span>
+          </button>
+          <a href="./game/index.html" class="btn-secondary">
+            <span>▶</span> PLAY IN BROWSER
+          </a>
+        </div>
+
+        <div class="trust-strip">
+          <span>🎧 Headphones Recommended</span>
+          <span>•</span>
+          <span>No Ads</span>
+          <span>•</span>
+          <span>No Login</span>
+          <span>•</span>
+          <span>100% Offline</span>
+        </div>
+      </div>
+
+      <a href="#story" class="scroll-hint" aria-label="Scroll down">↓</a>
+    </section>
+
+    <!-- Archival Story Section -->
+    <section id="story" class="section">
+      <div class="container">
+        <div class="dossier reveal">
+          <div class="stamp">CASE FILE • 17-08-98</div>
+          <div class="dossier-grid">
+            <div>
+              <p class="eyebrow">THE INCIDENT</p>
+              <h2>The Night the Lights Died</h2>
+              <p>
+                August 1998. A relentless monsoon knocks out power across the old courtyard haveli. By midnight, the brass main gate is chained from the inside, the oil <em>diyas</em> are sputtering out, and the caretaker's <em>rasoi</em> sits abandoned mid-meal.
+              </p>
+              <p>
+                Somewhere along the pillared <em>dalan</em>, the faint chime of ankle bells pauses outside your door. People called her <strong>Chhaya</strong>. Don't sprint. Don't rattle the locked <em>kothri</em> without a key. And when your torch starts to flicker — <strong>hide</strong>.
+              </p>
+            </div>
+            <div class="dossier-meta">
+              <div class="meta-row"><span>LOCATION</span><b>Old Courtyard Haveli</b></div>
+              <div class="meta-row"><span>DATE</span><b>17 August 1998</b></div>
+              <div class="meta-row"><span>PLAYTIME</span><b>1–3 Min Vertical Slice</b></div>
+              <div class="meta-row"><span>THREAT</span><b class="danger">Chhaya (Ghungroo Entity)</b></div>
+              <div class="meta-row"><span>CONTROLS</span><b>Touch Joystick &amp; Keyboard</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">BUILT FOR DREAD &amp; 60 FPS</p>
+          <h2>Core Survival Mechanics</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="card reveal">
+            <div class="card-icon">🪔</div>
+            <h3>Light Is Finite</h3>
+            <p>Your halogen torch drains battery and flickers near danger. Strike scarce matchsticks for a brief, warm amber radius that cuts through the monsoon fog.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🔔</div>
+            <h3>Chhaya Stalker AI</h3>
+            <p>She patrols the verandahs, investigates noise spikes from sprinting or rattling locks, interferes with lights, and hunts with chilling <em>ghungroo</em> cues.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🚪</div>
+            <h3>Hide &amp; Hold Breath</h3>
+            <p>Slip inside carved teakwood <em>almirahs</em> or behind torn velvet curtains to break line-of-sight. Hold your breath quietly — gasp too late and she hears you.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🌧️</div>
+            <h3>Procedural Monsoon Audio</h3>
+            <p>Real-time synthesized rain, distant thunder, low dissonant tanpura drone, rising heartbeat, and spatial <em>ghungroo</em> chimes — zero bulky asset downloads.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Escape Objective Blueprint -->
+    <section id="items" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">THE ESCAPE LOOP</p>
+          <h2>Three Relics Between You and the Gate</h2>
+        </div>
+
+        <div class="items-grid">
+          <div class="item-card reveal">
+            <span class="item-num">01</span>
+            <h3>Brass Courtyard Key</h3>
+            <p class="item-loc">Found in: <b>Baithak (East Parlor)</b></p>
+            <p>Unlocks the sealed <em>Kothri</em> storehouse and removes the outer padlock on the Main Haveli Gate.</p>
+          </div>
+          <div class="item-card reveal">
+            <span class="item-num">02</span>
+            <h3>Kerosene Can</h3>
+            <p class="item-loc">Found in: <b>Rasoi (SE Kitchen)</b></p>
+            <p>Soaks the seized, monsoon-rusted chain and hinges so the iron gate latch can finally turn.</p>
+          </div>
+          <div class="item-card reveal">
+            <span class="item-num">03</span>
+            <h3>Fuse / Latch Bolt</h3>
+            <p class="item-loc">Found in: <b>Locked Kothri (SW)</b></p>
+            <p>Completes the gate mechanism and drops the heavy crossbar. Expect a loud noise spike when it clangs open.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APK Install & Requirements -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">ANDROID INSTALLATION</p>
+          <h2>How to Install the APK</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-badge">1</div>
+            <h3>Download <code>haveli-1998.apk</code></h3>
+            <p>Tap the download button above to save the lightweight offline Android installer to your phone or tablet.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-badge">2</div>
+            <h3>Allow Unknown Apps</h3>
+            <p>Open the downloaded APK and allow your browser or file manager to install from unknown sources when Android asks.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-badge">3</div>
+            <h3>Plug In Headphones &amp; Play</h3>
+            <p>Turn your phone sideways (landscape), lower the room lights, and tap <strong>ENTER HAVELI</strong>.</p>
+          </div>
+        </div>
+
+        <div class="release-box reveal">
+          <div class="release-info">
+            <h3>Release Build Info</h3>
+            <div class="specs">
+              <span><b>Version:</b> v0.1.0 (Vertical Slice)</span>
+              <span><b>Package:</b> <code>com.desihorror.haveli1998</code></span>
+              <span><b>Min Android:</b> 8.0 Oreo (WebGL)</span>
+              <span><b>Orientation:</b> Landscape</span>
+              <span><b>Network:</b> 100% Offline</span>
+            </div>
+            <p class="changelog">
+              <b>v0.1.0 Notes:</b> First playable courtyard slice, procedural WebGL monsoon lighting, Chhaya AI state machine, 3 hiding spots, mobile virtual joystick, and built-in <code>~</code> tuning overlay.
+            </p>
+          </div>
+          <div class="release-action">
+            <button class="btn-primary trigger-dl">
+              <span class="dl-icon">⬇</span>
+              <span class="dl-text">
+                <strong>GET APK v0.1.0</strong>
+                <small>Direct Download</small>
+              </span>
+            </button>
+            <a href="./game/index.html" class="mini-link">Or test instantly in browser →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="section">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">QUESTIONS</p>
+          <h2>Before You Enter</h2>
+        </div>
+
+        <details class="faq-item reveal">
+          <summary>Is the APK safe and free of ads or tracking?</summary>
+          <p>Yes. The build contains zero ads, zero analytics trackers, zero login walls, and requests no sensitive Android permissions. Everything runs locally offline inside WebView.</p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Why does Android warn about installing an APK?</summary>
+          <p>Android displays a standard warning for any app installed outside the Google Play Store. Once the full game is published on Google Play as a signed <code>.aab</code> bundle, that warning goes away.</p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Can I play on desktop or tablet without installing?</summary>
+          <p>Yes! Click <strong>Play in Browser</strong> above to jump straight into the live WebGL build with WASD + Mouse (or touch joystick on tablets/phones).</p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>I clicked Download and saw "APK Not Uploaded Yet" — how do I attach mine?</summary>
+          <p>Once you build <code>app-debug.apk</code> using GitHub Actions or Android Studio, rename it to <code>haveli-1998.apk</code> and place it inside <code>downloads/haveli-1998.apk</code>. With the included GitHub Actions workflow, this happens automatically.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand"><span class="diya-dot"></span><span>HAVELI <b>1998</b></span></div>
+        <p class="footer-note">Indie Indian survival-escape horror vertical slice. Wear headphones in a dark room.</p>
+      </div>
+      <div class="footer-links">
+        <a href="./game/index.html">Play Web Build</a>
+        <a href="./ANDROID_APK_GUIDE.md">APK Build Guide</a>
+        <a href="#download">Download APK</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Smart Modal (shown when APK file isn't uploaded into website/downloads/ yet) -->
+  <div id="apk-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+      <p class="eyebrow">DEVELOPER SETUP NOTE</p>
+      <h3 id="modal-title">APK Binary Not Attached Yet</h3>
+      <p>
+        Your horror download portal is ready, but <code>downloads/haveli-1998.apk</code> hasn't been dropped in yet.
+      </p>
+      <ol class="modal-steps">
+        <li>Push this repo to GitHub — <b>GitHub Actions</b> (<code>.github/workflows/build-apk-and-pages.yml</code>) automatically builds and publishes the APK!</li>
+        <li>Or build locally with Android Studio and rename <code>app-debug.apk</code> → <code>haveli-1998.apk</code>.</li>
+        <li>Copy it into <code>downloads/haveli-1998.apk</code>.</li>
+      </ol>
+      <p class="modal-hint">As soon as that file exists, this button triggers the real Android APK download automatically.</p>
+      <div class="modal-actions">
+        <a href="./game/index.html" class="btn-primary small-cta">▶ Play Live Web Build Now</a>
+        <button id="modal-ok" class="btn-secondary small-cta">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

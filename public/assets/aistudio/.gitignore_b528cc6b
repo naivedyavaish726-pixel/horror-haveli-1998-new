@@ -1,0 +1,7 @@
+node_modules/
+www/
+android/
+pages-dist/
+.DS_Store
+Thumbs.db
+*.log

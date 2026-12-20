@@ -1,0 +1,6 @@
+{
+  "name": "Desi Horror: Haveli 1998",
+  "description": "Indian survival-escape horror game set in a monsoon-drenched courtyard haveli, packaged with an automated GitHub Actions Android APK build workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
